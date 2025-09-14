@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dominant: #d8d5db;
+  --color-secondary: #adacb5;
+  --color-accent: #2d3142;
+}
